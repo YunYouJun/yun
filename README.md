@@ -33,7 +33,7 @@ AI 人格卡（供复制到 Codex `AGENTS.md`，不是 el-bot 官方接口）：
 
 ## 小云 3D 模型
 
-[下载 Q5 版 GLB 与查看 Three.js 接入示例](./models/xiaoyun/)。模型保留骨骼、表情和动画，使用 Meshopt 无损压缩，文件大小约 4.18 MB。
+[模型源码、共享缓存、CDN 和 Three.js 接入](./models/xiaoyun/)。模型保留骨骼、表情和动画，使用 Meshopt 无损压缩，文件大小约 4.18 MB。
 
 ## 动效吉祥物
 

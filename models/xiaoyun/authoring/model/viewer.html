@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>小云 · Q5.2 三渲二试镜</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;color:#152e52;background:#f2f7fe;font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+body{display:grid;grid-template-columns:minmax(0,1fr) 352px}
+main{position:sticky;top:0;height:100svh;overflow:hidden;background:radial-gradient(ellipse at 50% 37%,#fff 2%,#f6faff 56%,#ddeafa 105%)}
+main:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#6390c314 1px,transparent 1px),linear-gradient(90deg,#6390c314 1px,transparent 1px);background-size:36px 36px;mask-image:radial-gradient(ellipse at center,transparent 20%,black 94%)}
+main:after{content:"";position:absolute;left:50%;bottom:4%;transform:translateX(-50%);width:min(46%,35vh);height:5%;background:radial-gradient(ellipse closest-side,#4567a63b,transparent);pointer-events:none}
+main[data-trick=yes]:after,main[data-detail=yes]:after{display:none}canvas{position:absolute;inset:0;z-index:1;width:100%;height:100%;cursor:grab;touch-action:none}canvas:active{cursor:grabbing}
+#state{position:absolute;inset:50% auto auto 50%;width:70%;text-align:center;transform:translate(-50%,-50%);color:#4e6890}
+body[data-ready=yes] #state{display:none}
+aside{padding:clamp(18px,3.2vh,38px) 26px 20px;background:#fff;border-left:1px solid #d7e5f4;display:flex;flex-direction:column;gap:clamp(12px,2vh,21px)}
+header{display:flex;align-items:center;gap:14px}header svg{width:49px;height:49px}
+h1,h2,p{margin:0}h1{font-size:24px;letter-spacing:.03em;line-height:1.36}small{font:600 10px/1.4 ui-monospace,monospace;letter-spacing:.16em;color:#2571bc}
+section{display:grid;gap:8px}h2{font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:space-between}
+.row{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:5px}
+button{border:1px solid #dce6f3;background:#fff;padding:9px 1px;line-height:1.3;font-size:13px;color:#395472;border-radius:9px;font-family:inherit;cursor:pointer;font-weight:500;white-space:nowrap}
+button:disabled{opacity:.35;cursor:default}button:not(:disabled):not([aria-pressed=true]):hover{background:#f4f9ff;border-color:#a6caf0}
+button[aria-pressed=true],#play{background:#116acb;border-color:#116acb;color:white}
+button:focus-visible{outline:3px solid #87bfff;outline-offset:2px}
+#play{font-weight:600}#play:hover{background:#075bb8}#play[aria-pressed=true]{background:#193e70}
+#clock{font:500 12px ui-monospace,monospace;color:#4b6890}
+#seek{width:100%;accent-color:#1878d7;cursor:pointer;margin:3px 0}
+footer{margin-top:auto;font-size:11px;color:#60718b}footer a{color:inherit}
+.hint{font-size:12px;font-weight:400;color:#627897}
+#reference{color:#185f9e;background:#f4f9ff;padding:10px}
+#pair{display:grid;grid-template-columns:1fr 1fr;align-items:end;text-align:center;margin:15px 0;color:#42638c}
+#pair figure{margin:0;padding:0;min-width:0}
+#pair img{height:min(69vh,52vw);object-fit:contain}
+#pair figcaption{padding:9px 0;font-weight:500}
+#pair[hidden],dialog img[hidden]{display:none}
+dialog{width:min(96vw,1400px);max-width:none;background:white;color:inherit;border:0;border-radius:18px;padding:18px;box-shadow:0 20px 60px #16325142}
+dialog::backdrop{background:#0b234e73}
+dialog header{justify-content:space-between;flex-wrap:wrap}dialog img{width:100%;display:block;max-height:75vh;object-fit:contain}
+dialog button{padding:8px 15px}dialog p{font-size:12px;color:#536b89}
+@media(max-width:780px){
+body{display:block}
+aside{padding:15px 18px max(22px,env(safe-area-inset-bottom));gap:14px;border:0;border-top:1px solid #dae7f6;position:relative;z-index:2}
+main{height:clamp(270px,50svh,635px);position:sticky;top:0;z-index:3;border-bottom:1px solid #d7e5f4}
+header svg{width:36px;height:36px}h1{font-size:18px}aside header small{display:none}
+aside header{gap:9px}
+section{gap:6px}
+button{padding:10px 2px;scroll-margin-top:54svh}
+footer{margin-top:2px}
+dialog{padding:10px}
+dialog button{padding:8px 5px;font-size:12px}
+dialog header{gap:7px}
+#pair{font-size:12px}
+}
+@media(max-height:560px) and (orientation:landscape){body{display:grid;grid-template-columns:minmax(0,1fr) 310px}main{position:sticky;height:100svh;top:0}}
+main[data-night=yes]{background:radial-gradient(ellipse at 50% 35%,#344876,#10182f)}
+</style>
+<body>
+<main><div id="state">正在载入小云…</div><canvas aria-label="可拖动、缩放的小云立体模型"></canvas></main>
+<aside>
+<header><svg viewBox="0 0 54 54" fill="none" aria-hidden="true"><rect width="54" height="54" rx="16" fill="#e5f3ff"/><path d="M17 37a8 8 0 0 1 0-16 10 10 0 0 1 19 1 7.6 7.6 0 0 1 0 15Z" stroke="#135fba" stroke-width="2.3" fill="white"/><path d="m40 9 2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#399aff"/></svg>
+<div><small>XIAOYUN　/　Q 05.2</small><h1>小云 · 三渲二试镜</h1></div></header>
+<section><h2>画风<span class="hint">Q5 对照仅支持挥手循环</span></h2>
+<div class="row"><button data-look="cel">Q5.2 三渲二</button><button data-look="soft">Q5.2 柔光</button><button data-look="old">Q5 对照</button></div></section>
+<div class="row"><button id="quality">轻量模型</button><button id="spring">发梢跟随</button><button id="night">夜景</button></div>
+<section><h2>发卡<span class="hint">两侧云饰固定</span></h2>
+<div class="row" id="pins"><button data-clip="">无发卡</button><button data-clip="Original">原版</button><button data-clip="Star">四角星</button><button data-clip="Home">Home</button></div></section>
+<section><h2>动作 <span id="clock">001 / 121</span></h2>
+<div class="row"><button id="play">播放动作</button><button data-pose data-t="0">立绘</button><button data-t="0">站姿</button><button data-t="45">挥手</button><button data-t="92">屈膝</button></div>
+<div class="row"><button id="stunt">播放后空翻</button><button data-back="60">腾空定格</button><button data-back="78">看落地</button></div>
+<input type="range" min="1" max="121" value="1" id="seek" aria-label="定位动画帧"></section>
+<section><h2>视角<span class="hint">拖动旋转 · 滚轮或双指缩放</span></h2>
+<div class="row" id="views"><button data-a="0">正面</button><button data-a="-30">斜侧</button><button data-a="90">侧面</button><button data-a="180">背面</button><button data-a="head">特写</button></div>
+<div class="row"><button id="spin">自动旋转</button><button id="bones">显示骨架</button></div></section>
+<section><h2>表情与口型<span class="hint">角色自身左右</span></h2>
+<div class="row"><button data-m="">原表情</button><button data-m="blinkLeft">眨左眼</button><button data-m="blinkRight">眨右眼</button><button data-m="close">闭口</button></div>
+<div class="row"><button data-m="aa">A</button><button data-m="ih">I</button><button data-m="ou">U</button><button data-m="ee">E</button><button data-m="oh">O</button></div>
+<div class="row"><button data-m="lookLeft">看左</button><button data-m="lookRight">看右</button><button data-m="lookUp">看上</button><button data-m="lookDown">看下</button></div>
+<div class="row"><button data-m="squint">半眯眼</button><button data-m="browUp">挑眉</button><button data-m="worry">困惑</button></div><small id="eyeMsg" hidden>播放后空翻会切回 Q5.2。</small>
+</section>
+<button id="reference">对照立绘与三视图 ↗</button>
+<footer>角色原设 Ai_Floverse · <a href="https://github.com/YunYouJun/yun">YunYouJun / yun</a><br>Q 版衍生模型 · CC BY-NC-SA 4.0</footer>
+</aside>
+<dialog><header><div class="row"><button data-ref="pair">立绘对照</button><button data-ref="art">二维设定</button><button data-ref="model">模型三视图</button></div><button id="exit">关闭</button></header>
+<div id="pair" hidden><figure><img id="original" alt="小云二维立绘"><figcaption>扁平 Q 版 V2 · 立绘</figcaption></figure><figure><img id="posed" alt="小云三渲二立绘姿势"><figcaption>Q5.2 · 模型渲染</figcaption></figure></div>
+<img id="refImage" alt="正面、侧面、背面"><p id="refNote"></p></dialog>
+<script id="origData" type="text/plain">FLAT_DATA</script>
+<script id="portraitData" type="text/plain">POSE_DATA</script>
+<script id="art" type="text/plain">ART_DATA</script>
+<script id="model" type="text/plain">SHEET_DATA</script>
+<script id="old" type="text/plain">OLD_DATA</script>
+<script id="lite" type="text/plain">LITE_DATA</script>
+<script id="data" type="text/plain">GLB_DATA</script>
+<script>APP_CODE</script>
+</body></html>

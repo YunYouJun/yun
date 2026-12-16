@@ -1,0 +1,12 @@
+{
+  "version": "q5.2-meshopt",
+  "sha256": "ff69c1fb767dcc80da83e6bfbcfa9b54f1393899c1b6fd8be1ce31d9b7e066f7",
+  "bytes": 4382852,
+  "mobile": {
+    "version": "q5.2-mobile",
+    "sha256": "2f41ca16f1769429162bcf4e862d9fd2061d6a00521cac0c4d38c82afd1fc619",
+    "bytes": 2574156,
+    "origin": "https://media.githubusercontent.com/media/YunYouJun/yun/713233278b8692c66919aa744b63a3d12e293376/models/xiaoyun/assets/xiaoyun-q5.2-mobile.glb"
+  },
+  "origin": "https://media.githubusercontent.com/media/YunYouJun/yun/713233278b8692c66919aa744b63a3d12e293376/models/xiaoyun/assets/xiaoyun-q5.2-meshopt.glb"
+}

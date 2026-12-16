@@ -1,0 +1,22 @@
+[
+  ["chest",-3],
+  ["head",14,4],
+  ["hairBack",-8],
+  ["hairBackEnd",-2],
+  ["rightFan",-8],
+  ["leftFan",-9],
+  ["rightLock",-7],
+  ["leftLock",-6],
+  ["rightUpperArm",2],
+  ["leftUpperArm",-4],
+  ["rightLowerArm",6],
+  ["leftLowerArm",5],
+  ["rightHand",-16,17],
+  ["leftHand",8,-20],
+  ["leftUpperLeg",7],
+  ["rightUpperLeg",-4],
+  ["leftLowerLeg",-11],
+  ["rightLowerLeg",6],
+  ["leftFoot",4,-5],
+  ["rightFoot",-2,6]
+]

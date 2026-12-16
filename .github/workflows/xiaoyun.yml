@@ -1,0 +1,18 @@
+name: Xiaoyun assets
+on:
+  push:
+    paths: ['models/xiaoyun/**', '.gitattributes', '.github/workflows/xiaoyun.yml']
+  pull_request:
+    paths: ['models/xiaoyun/**', '.gitattributes', '.github/workflows/xiaoyun.yml']
+permissions:
+  contents: read
+jobs:
+  consistency:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          lfs: false
+      - run: node --test models/xiaoyun/*.test.mjs
