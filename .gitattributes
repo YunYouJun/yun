@@ -1,2 +1,4 @@
 *.psd filter=lfs diff=lfs merge=lfs -text
 *.gif filter=lfs diff=lfs merge=lfs -text
+models/xiaoyun/assets/*.glb filter=lfs diff=lfs merge=lfs -text
+models/xiaoyun/assets/01-Turnaround.png filter=lfs diff=lfs merge=lfs -text

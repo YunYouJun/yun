@@ -1,1 +1,5 @@
 *.glb
+local/
+!assets/*.glb
+*.blend
+*.blend[0-9]*
