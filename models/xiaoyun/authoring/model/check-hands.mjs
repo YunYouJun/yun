@@ -5,7 +5,7 @@ import assert from 'node:assert/strict'
 const [dir,home]=process.argv.slice(2)
 const T=await import(resolve(home,'node_modules/three/build/three.module.js'))
 const {GLTFLoader}=await import(resolve(home,'node_modules/three/examples/jsm/loaders/GLTFLoader.js'))
-const src=readFileSync(resolve(dir,'Yun-Q5.2.glb'))
+const src=readFileSync(resolve(dir,'Yun-Q5.3.glb'))
 const ref=JSON.parse(readFileSync(resolve(dir,'hand-poses.json'),'utf8'))
 const {scene,animations}=await new GLTFLoader().parseAsync(src.buffer.slice(src.byteOffset,src.byteOffset+src.byteLength),'')
 const mixer=new T.AnimationMixer(scene)

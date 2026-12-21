@@ -1,12 +1,12 @@
 # Package geometry, rest pose and animation in a single portable glTF.
 for o in scene.objects:o.select_set(True)
-bpy.ops.export_scene.gltf(filepath=str(out/'Yun-Q5.2.glb'),export_format='GLB',use_selection=True,
+bpy.ops.export_scene.gltf(filepath=str(out/'Yun-Q5.3.glb'),export_format='GLB',use_selection=True,
     export_animations=True,export_animation_mode='SCENE',export_anim_scene_split_object=False,
     export_morph_normal=False,export_extras=True,export_vertex_color='ACTIVE',export_all_vertex_colors=False,
-    export_copyright='Xiaoyun / Ai_Floverse, YunYouJun / Q5.2 adaptation / CC BY-NC-SA 4.0')
+    export_copyright='Xiaoyun / Ai_Floverse, YunYouJun / Q5.3 adaptation / CC BY-NC-SA 4.0')
 # Let non-Blender viewers switch optional clip nodes by toggling their scale.
 import struct
-glb=out/'Yun-Q5.2.glb'
+glb=out/'Yun-Q5.3.glb'
 raw=glb.read_bytes()
 length=struct.unpack_from('<I',raw,12)[0]
 gltf=json.loads(raw[20:20+length])
@@ -53,4 +53,4 @@ for o in scene.objects:o.select_set(False)
 rig.select_set(True)
 scene.frame_set(1)
 partfile('studio.py')
-bpy.ops.wm.save_as_mainfile(filepath=str(out/'Yun-Q5.2.blend'),compress=True)
+bpy.ops.wm.save_as_mainfile(filepath=str(out/'Yun-Q5.3.blend'),compress=True)

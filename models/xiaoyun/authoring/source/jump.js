@@ -54,7 +54,7 @@ function makeJump(T, model, base) {
    pitch('chest',lean*.42)
    pitch('head',nod)
    pitch('hairBack',drag*.57-lean*.32)
-   pitch('hairBackEnd',sample(t-.082)[8]*.48)
+   pitch('hairBackEnd',sample(t-.116)[8]*.66)
    pitch('ahoge',-tip*1.25)
    for (const [sign,name] of [[-1,'right'],[1,'left']]){
      const d=sign*6*tuck
@@ -66,7 +66,7 @@ function makeJump(T, model, base) {
      pitch(name+'Hand',elbow*.25)
      pitch(name+'Hem',leg*.49+drag*.18)
      pitch(name+'Fan',drag*.49-lean*.28)
-     pitch(name+'FanEnd',sample(t-.062+.025*sign)[8]*.60)
+     pitch(name+'FanEnd',sample(t-.094+.032*sign)[8]*.71,sign*drag*.10)
      // Lift side locks clear of the shoulder arc during takeoff and landing.
      const sweep=smooth(37.05,37.31,t)*(1-smooth(38.74,39.06,t))
      pitch(name+'Lock',tip*.40+23*sweep,sign*16*sweep)

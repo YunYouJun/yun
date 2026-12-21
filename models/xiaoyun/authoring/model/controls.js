@@ -156,11 +156,11 @@ function boot(){
         $('#original').src=data('origData')
         $('#posed').src=data('portraitData')
       }
-      $('#refNote').textContent='左边是视频使用的二维立绘，右边是 Q5.2 三维模型在「立绘」姿势下的正面渲染。'
+      $('#refNote').textContent='左边是视频使用的二维立绘，右边是 Q5.3 三维模型在「立绘」姿势下的正面渲染。'
       return
     }
     $('#refImage').src=data(name)
-    $('#refNote').textContent=name==='art'?'Q2 建模设定，基于 flat-v2 与主立绘。侧面与背面为推定。':'Q5.2 三渲二正交视图，无项目发卡，低 A 姿势。'
+    $('#refNote').textContent=name==='art'?'Q2 建模设定，基于 flat-v2 与主立绘。侧面与背面为推定。':'Q5.3 三渲二正交视图，无项目发卡，低 A 姿势。'
   })
   $('#reference').onclick=()=>{running(false);rotate(false);$('[data-ref]').click();dialog.showModal()}
   $('#exit').onclick=()=>dialog.close()

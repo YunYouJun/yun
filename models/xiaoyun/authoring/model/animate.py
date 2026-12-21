@@ -111,12 +111,12 @@ for frame,lift,wave,nod,knee,lean in [
     # Tips follow the turn a few frames late and settle before the loop seam.
     lag={12:.3,25:1.8,36:1,45:-.86,52:.85,61:-.77,71:-2.2,82:-.9,93:-1.75,101:1.2,114:.28}.get(frame,0)
     rotate('hairBack',2*lift+3*knee,5*nod+drift*.4,6*nod)
-    rotate('hairBackEnd',1.2*wave,-2*lean-drift+lag,2*wave)
+    rotate('hairBackEnd',1.9*wave+lag,-2*lean-1.35*drift+lag,2*wave+lag)
     for k,sd in sides:
         rotate(sd+'Lock',-15*abs(lean),4*nod-4*k*lift-(24*min(1,lift*1.65) if k<0 else 0),3*wave)
         rotate(sd+'LockEnd',wave*2+lag,3*wave+lag,lag*k)
         rotate(sd+'Fan',2*lift,4*nod,3*lean)
-        rotate(sd+'FanEnd',2*knee+k*drift*.54,2.3*wave-2.9*k*lift-drift*(1+.23*k),drift*.5+lag)
+        rotate(sd+'FanEnd',2*knee+k*drift*.78+lag,2.3*wave-2.9*k*lift-drift*(1+.23*k),drift*.7+lag*(1.4+.32*k))
         rotate(sd+'Ribbon',-5*abs(lean),-k*3*wave,0)
         rotate(sd+'Hem',-9*knee if k==1 else 0,-2*lean,0)
 for n,track in {

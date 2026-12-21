@@ -6,7 +6,7 @@ args=sys.argv[sys.argv.index('--')+1:]
 scene=bpy.context.scene
 pic=bpy.data.images.load(str(Path(args[0]).resolve()))
 assert tuple(pic.size)==(1774,887)
-pic.name='01 • Xiaoyun Q5.2 • Turnaround'
+pic.name='01 • Xiaoyun Q5.3 • Turnaround'
 pic.pack()
 pic.filepath='//01-Turnaround.png'
 guides=bpy.data.collections.new('09 • Turnaround')
@@ -58,7 +58,7 @@ for pb in rig.pose.bones:
     if pb.rotation_mode=='QUATERNION':
         pb.keyframe_insert(data_path='rotation_quaternion',frame=1,group=pb.name)
 asset.asset_mark()
-asset.asset_data.description='小云 Q5.2 · 拍摄用的歪头立绘姿势。第 1 帧应用，保留脸部动画。'
+asset.asset_data.description='小云 Q5.3 · 拍摄用的歪头立绘姿势。第 1 帧应用，保留脸部动画。'
 rig.animation_data.action=wave
 rig.animation_data.action_slot=slot
 scene.frame_set(1)
@@ -66,7 +66,7 @@ bpy.context.view_layer.update()
 for name,*_ in deltas:
     assert rig.pose.bones[name].rotation_quaternion.rotation_difference(rest[name]).angle<.001
 note=bpy.data.texts.new('READ ME • 小云')
-note.write('''小云 Q5.2 | YunYouJun / yun | Ai_Floverse 原设 | CC BY-NC-SA 4.0
+note.write('''小云 Q5.3 | YunYouJun / yun | Ai_Floverse 原设 | CC BY-NC-SA 4.0
 正面基于 flat-v2。侧面与背面沿用 Q2 的推定，并调整了发束。三视图已内嵌在 Images。
 第 1 帧为低 A 姿势。第 12 帧闭眼，第 46 帧挥手，第 93 帧屈膝。第 121 帧回到起点。
 立绘姿势已单独保存为 Portrait 动作资产。选中骨架，在动作编辑器第 1 帧切换。切回 XiaoyunAction 可播放挥手。

@@ -7,7 +7,7 @@ const [work,home,q2]=process.argv.slice(2)
 const {chromium}=await import(resolve(home,'node_modules/playwright-core/index.mjs'))
 const esbuild=process.env.ESBUILD||'esbuild'
 const session=resolve(work,'proofs.html')
-const data=readFileSync(resolve(work,'Yun-Q5.2.glb'),'base64')
+const data=readFileSync(resolve(work,'Yun-Q5.3.glb'),'base64')
 const old=readFileSync(resolve(q2,'xiaoyun-q5-meshopt.glb'),'base64')
 const js=execFileSync(esbuild,['--bundle','--format=iife','--minify'],{cwd:home,encoding:'utf8',maxBuffer:4e6,input:'const portraitOffsets='+readFileSync(resolve(import.meta.dirname,'portrait.json'),'utf8')+';\n'+readFileSync(resolve(import.meta.dirname,'preview.js'),'utf8')+`
 function boot(){
@@ -69,7 +69,7 @@ try{
   }
   writeFileSync(resolve(work,'02-Model.png'),await img('orthos'))
   writeFileSync(resolve(work,'03-Clips.png'),await img('clips'))
-  writeFileSync(resolve(work,'05-Q5-Q5.2.png'),await img('compare'))
+  writeFileSync(resolve(work,'05-Q5-Q5.3.png'),await img('compare'))
   writeFileSync(resolve(work,'06-Portrait.png'),await img('portrait'))
   writeFileSync(resolve(work,'07-Yun-Alpha.png'),await img('alpha'))
   console.log('sheets done')

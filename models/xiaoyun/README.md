@@ -1,6 +1,6 @@
 # 小云 3D 模型
 
-本目录是小云 3D 模型的唯一事实源。[建模源码](./authoring)负责造型、动作与导出。[正式版清单](./asset.json)指定 Q5 Meshopt，[候选版清单](./candidate.json)指定 Q5.2 标准版和轻量版。两版均保留骨架、表情、发夹和 Hello、Backflip 动作。
+本目录是小云 3D 模型的唯一事实源。[建模源码](./authoring)负责造型、动作与导出。[正式版清单](./asset.json)指定 Q5 Meshopt，[候选版清单](./candidate.json)指定 Q5.3 标准版和轻量版。两版均保留骨架、表情、发夹和 Hello、Backflip 动作。
 
 [模型与三视图](./assets)通过 Git LFS 管理。Git 中的版本清单决定采用哪一份文件。Home 和其他项目按清单获取只读副本，COS、CDN 和本机缓存负责分发。发布新候选版时先以新文件名提交模型，再将清单的 origin 固定到该提交，核验通过后单独决定是否升级正式版。
 
@@ -48,7 +48,7 @@ node --test models/xiaoyun/*.test.mjs
 
 ## 建模
 
-在 yun 根目录执行 `zsh models/xiaoyun/authoring/source/rebuild.zsh` 可在 Movies 生成独立的 Q5.2 工程和离线试镜。使用 Blender 5.3、Chrome、Node、esbuild、已安装依赖的 Home 工程。通过 HOME_REPO、BLENDER、ESBUILD 和 XIAOYUN_OUTPUT 可覆盖路径。重建前运行上面的 git lfs pull，脚本会校验 assets 下的三视图与 Q5 压缩版。构建不会自动改变正式或候选版本。
+在 yun 根目录执行 `zsh models/xiaoyun/authoring/source/rebuild.zsh` 可在 Movies 生成独立的 Q5.3 工程和离线试镜。使用 Blender 5.3、Chrome、Node、esbuild、已安装依赖的 Home 工程。通过 HOME_REPO、BLENDER、ESBUILD 和 XIAOYUN_OUTPUT 可覆盖路径。重建前运行上面的 git lfs pull，脚本会校验 assets 下的三视图与 Q5 压缩版。构建不会自动改变正式或候选版本。
 
 ## 在 Three.js 中使用
 
@@ -85,4 +85,4 @@ export async function addXiaoyun(scene) {
 
 ## 署名
 
-小云 Xiaoyun · 原设 [Ai_Floverse](https://twitter.com/Ai_Floverse) · YunYouJun · Q5 与 Q5.2 改编及 Meshopt 无损压缩。遵循 [CC BY-NC-SA 4.0](../../CC-BY-NC-SA-4.0)，请保留署名、注明修改、仅作非商业使用，并以相同许可分享改编作品。
+小云 Xiaoyun · 原设 [Ai_Floverse](https://twitter.com/Ai_Floverse) · YunYouJun · Q5、Q5.2 与 Q5.3 改编及 Meshopt 无损压缩。遵循 [CC BY-NC-SA 4.0](../../CC-BY-NC-SA-4.0)，请保留署名、注明修改、仅作非商业使用，并以相同许可分享改编作品。

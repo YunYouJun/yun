@@ -3,7 +3,7 @@ import {createHash} from 'node:crypto'
 import assert from 'node:assert/strict'
 import {resolve} from 'node:path'
 const out=process.argv[2]
-const glb=readFileSync(resolve(out,'Yun-Q5.2.glb'))
+const glb=readFileSync(resolve(out,'Yun-Q5.3.glb'))
 const scene=JSON.parse(glb.subarray(20,20+glb.readUInt32LE(12)).toString())
 const spec=JSON.parse(readFileSync(resolve(out,'rig.json'),'utf8'))
 const find=name=>scene.nodes.findIndex(n=>n.name===name)

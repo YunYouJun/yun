@@ -1,4 +1,4 @@
-"""Blender 5 / Xiaoyun Q5.2. Coordinates are landmarks on the 887 px model sheet.
+"""Blender 5 / Xiaoyun Q5.3. Coordinates are landmarks on the 887 px model sheet.
 Run in background with -- WORK. Authoring data is independent from the preview."""
 from pathlib import Path
 import sys, bpy, math, json
@@ -137,7 +137,7 @@ for cat,pal,items in [('Humanoid','THEME04',[n for n in humans if not any(f in n
     if cat=='Digits':bc.is_visible=False
 rig['clip']=0
 rig.id_properties_ui('clip').update(min=0,max=3,description='0  None    1  Original    2  Star    3  Home')
-rig['source']='Ai_Floverse / YunYouJun/yun • flat-v2 • CC BY-NC-SA 4.0 • derived Q5.2'
+rig['source']='Ai_Floverse / YunYouJun/yun • flat-v2 • CC BY-NC-SA 4.0 • derived Q5.3'
 rig['pose']='A • 30 fps • 1 neutral / 46 wink / 93 knee bend / 121 neutral'
 inkhex='10274C'
 softink='678CC9'

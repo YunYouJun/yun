@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>小云 · Q5.2 三渲二试镜</title>
+<title>小云 · Q5.3 三渲二试镜</title>
 <style>
 *{box-sizing:border-box}body{margin:0;min-height:100svh;color:#152e52;background:#f2f7fe;font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
 body{display:grid;grid-template-columns:minmax(0,1fr) 352px}
@@ -57,9 +57,9 @@ main[data-night=yes]{background:radial-gradient(ellipse at 50% 35%,#344876,#1018
 <main><div id="state">正在载入小云…</div><canvas aria-label="可拖动、缩放的小云立体模型"></canvas></main>
 <aside>
 <header><svg viewBox="0 0 54 54" fill="none" aria-hidden="true"><rect width="54" height="54" rx="16" fill="#e5f3ff"/><path d="M17 37a8 8 0 0 1 0-16 10 10 0 0 1 19 1 7.6 7.6 0 0 1 0 15Z" stroke="#135fba" stroke-width="2.3" fill="white"/><path d="m40 9 2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#399aff"/></svg>
-<div><small>XIAOYUN　/　Q 05.2</small><h1>小云 · 三渲二试镜</h1></div></header>
+<div><small>XIAOYUN　/　Q 05.3</small><h1>小云 · 三渲二试镜</h1></div></header>
 <section><h2>画风<span class="hint">Q5 对照仅支持挥手循环</span></h2>
-<div class="row"><button data-look="cel">Q5.2 三渲二</button><button data-look="soft">Q5.2 柔光</button><button data-look="old">Q5 对照</button></div></section>
+<div class="row"><button data-look="cel">Q5.3 三渲二</button><button data-look="soft">Q5.3 柔光</button><button data-look="old">Q5 对照</button></div></section>
 <div class="row"><button id="quality">轻量模型</button><button id="spring">发梢跟随</button><button id="night">夜景</button></div>
 <section><h2>发卡<span class="hint">两侧云饰固定</span></h2>
 <div class="row" id="pins"><button data-clip="">无发卡</button><button data-clip="Original">原版</button><button data-clip="Star">四角星</button><button data-clip="Home">Home</button></div></section>
@@ -74,13 +74,13 @@ main[data-night=yes]{background:radial-gradient(ellipse at 50% 35%,#344876,#1018
 <div class="row"><button data-m="">原表情</button><button data-m="blinkLeft">眨左眼</button><button data-m="blinkRight">眨右眼</button><button data-m="close">闭口</button></div>
 <div class="row"><button data-m="aa">A</button><button data-m="ih">I</button><button data-m="ou">U</button><button data-m="ee">E</button><button data-m="oh">O</button></div>
 <div class="row"><button data-m="lookLeft">看左</button><button data-m="lookRight">看右</button><button data-m="lookUp">看上</button><button data-m="lookDown">看下</button></div>
-<div class="row"><button data-m="squint">半眯眼</button><button data-m="browUp">挑眉</button><button data-m="worry">困惑</button></div><small id="eyeMsg" hidden>播放后空翻会切回 Q5.2。</small>
+<div class="row"><button data-m="squint">半眯眼</button><button data-m="browUp">挑眉</button><button data-m="worry">困惑</button></div><small id="eyeMsg" hidden>播放后空翻会切回 Q5.3。</small>
 </section>
 <button id="reference">对照立绘与三视图 ↗</button>
 <footer>角色原设 Ai_Floverse · <a href="https://github.com/YunYouJun/yun">YunYouJun / yun</a><br>Q 版衍生模型 · CC BY-NC-SA 4.0</footer>
 </aside>
 <dialog><header><div class="row"><button data-ref="pair">立绘对照</button><button data-ref="art">二维设定</button><button data-ref="model">模型三视图</button></div><button id="exit">关闭</button></header>
-<div id="pair" hidden><figure><img id="original" alt="小云二维立绘"><figcaption>扁平 Q 版 V2 · 立绘</figcaption></figure><figure><img id="posed" alt="小云三渲二立绘姿势"><figcaption>Q5.2 · 模型渲染</figcaption></figure></div>
+<div id="pair" hidden><figure><img id="original" alt="小云二维立绘"><figcaption>扁平 Q 版 V2 · 立绘</figcaption></figure><figure><img id="posed" alt="小云三渲二立绘姿势"><figcaption>Q5.3 · 模型渲染</figcaption></figure></div>
 <img id="refImage" alt="正面、侧面、背面"><p id="refNote"></p></dialog>
 <script id="origData" type="text/plain">FLAT_DATA</script>
 <script id="portraitData" type="text/plain">POSE_DATA</script>
