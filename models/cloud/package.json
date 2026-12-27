@@ -1,0 +1,27 @@
+{
+  "name": "@yunyoujun/cloud-3d",
+  "private": true,
+  "type": "module",
+  "license": "CC-BY-NC-SA-4.0",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4174 --strictPort",
+    "build": "vite build",
+    "test": "node --test tests/*.test.mjs",
+    "typecheck": "tsc --noEmit",
+    "validate": "node authoring/validate.mjs",
+    "verify": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.188.0",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "playwright": "1.66.1",
+    "typescript": "5.9.3",
+    "vite": "8.3.5"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}

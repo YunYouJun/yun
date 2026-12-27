@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#52B2FF"/><stop offset="1" stop-color="#007FFF"/></linearGradient>
+    <linearGradient id="snow" x2="0" y2="1"><stop offset=".5" stop-color="white"/><stop offset="1" stop-color="#E0EDFF"/></linearGradient>
+  </defs>
+  <rect fill="url(#sky)" width="64" height="64" rx="16"/>
+  <g transform="translate(32 32) scale(.886153846) translate(-32 -32)">
+    <path fill="url(#snow)" d="M17.078261 49.295652A11.078261 11.078261 0 0 1 15.452343 27.259095A17.182609 17.182609 0 0 1 48.547657 27.259095A11.078261 11.078261 0 0 1 46.921739 49.295652Z"/>
+    <path stroke="#1D8CF8" stroke-width="3.9" stroke-linecap="round" d="M26.67 31.87v5.46m10.66-5.46v5.46"/>
+  </g>
+</svg>

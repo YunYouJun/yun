@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#97d1ff">
+    <title>小云 · Cloud Studio</title>
+    <link rel="icon" href="./bot.svg">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <main>
+      <div class="studio">
+        <h1><img src="./bot.svg" alt="">小云 <span>Cloud Studio</span></h1>
+        <div id="stage" role="img" aria-label="小云 3D，轻点、拖拽或抚摸小云"></div>
+        <div class="gestures" aria-label="体验互动">
+          <button data-gesture="poke">
+            <svg viewBox="0 0 44 44"><path d="M19 26l-3-13a3 3 0 0 1 6-1l2 10c2-3 5-2 6 0 2-1 4 0 5 2 4-1 5 3 5 6 0 7-5 11-11 11-5 0-8-1-12-6l-5-6c-2-3 2-6 5-3l4 3"/><path d="M18 2v3M7 6l3 3M3 16h5M28 6l-3 3"/></svg>
+            戳一戳
+          </button>
+          <button data-gesture="pull">
+            <svg viewBox="0 0 44 44"><path d="M18 30V17a3 3 0 0 1 6 0v7a3 3 0 0 1 5 0c2-1 5 0 5 2 3 0 4 2 4 5 0 7-5 10-11 10-5 0-8-2-11-5l-6-6c-2-3 1-6 5-3zM7 7h30M11 3 7 7l4 4M33 3l4 4-4 4"/></svg>
+            拉一拉
+          </button>
+          <button data-gesture="pet">
+            <svg viewBox="0 0 44 44"><path d="M10 23c-4-4 0-8 4-6l7 4-9-6c-4-3-1-8 3-6l9 6-6-4c-4-3 0-7 3-5l8 5c10 6 12 15 8 22s-11 9-18 5L6 30c-5-4-1-9 4-7l7 4zM31 4l4 2c3 2 5 5 6 7"/></svg>
+            摸摸头
+          </button>
+        </div>
+        <output id="status" aria-live="polite">加载中…</output>
+      </div>
+      <aside aria-label="小云控制台">
+        <section>
+          <div class="bar">
+            <h2>表情</h2>
+            <button id="reset"><svg viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></svg>重置</button>
+          </div>
+          <div id="expressions" class="buttons"></div>
+        </section>
+        <section>
+          <h2>动作</h2>
+          <div id="actions" class="buttons"></div>
+        </section>
+        <section>
+          <h2>配色</h2>
+          <div id="themes" class="buttons">
+            <button data-theme="bot" aria-pressed="true"><svg><use href="#cloud"/></svg>Bot 白云蓝眼</button>
+            <button data-theme="classic" aria-pressed="false"><svg><use href="#cloud"/></svg>经典蓝云白眼</button>
+          </div>
+        </section>
+        <label class="bar switch">图标预览<input id="preview" type="checkbox" role="switch"></label>
+        <div class="elasticity">
+          <div class="bar">
+            <label for="bounce">Q弹度</label>
+            <output for="bounce" id="percent">75%</output>
+          </div>
+          <input id="bounce" type="range" min="0" max="100" value="75">
+        </div>
+      </aside>
+    </main>
+    <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+      <defs>
+        <linearGradient id="white" x2="0" y2="1">
+          <stop stop-color="#fff"/><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#d7e6f9"/>
+        </linearGradient>
+        <linearGradient id="blue" x2="0" y2="1">
+          <stop stop-color="#4caafb"/><stop offset="1" stop-color="#0572ff"/>
+        </linearGradient>
+      </defs>
+      <symbol id="cloud" viewBox="5 14 54 36">
+        <path fill="var(--body)" d="M17.078261 49.295652A11.078261 11.078261 0 0 1 15.452343 27.259095A17.182609 17.182609 0 0 1 48.547657 27.259095A11.078261 11.078261 0 0 1 46.921739 49.295652Z"/>
+        <path stroke="var(--eyes)" stroke-width="3.9" stroke-linecap="round" d="M26.67 31.87v5.46m10.66-5.46v5.46"/>
+      </symbol>
+    </svg>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
